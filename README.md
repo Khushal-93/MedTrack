@@ -8,16 +8,16 @@
 
 MediShield is designed for rapid 2-hour hackathon execution by a team of 3 developers or AI coding agents working in parallel. All architecture, design decisions, API contracts, and task allocations are documented in detail below:
 
-- [📋 **Product Requirement Document (PRD.md)**](file:///C:/Projects/MedTrack/PRD.md)  
+- [📋 **Product Requirement Document (PRD.md)**](PRD.md)  
   *Executive summary, problem statement, user personas, functional & non-functional requirements.*
 
-- [🛠️ **Tech Stack & Implementation Specifications (TECH_STACK.md)**](file:///C:/Projects/MedTrack/TECH_STACK.md)  
+- [🛠️ **Tech Stack & Implementation Specifications (TECH_STACK.md)**](TECH_STACK.md)  
   *Next.js App Router, TypeScript, Tailwind CSS, Prisma ORM, SQLite schema, and package dependencies.*
 
-- [🎨 **System Architecture & Design Specification (DESIGN.md)**](file:///C:/Projects/MedTrack/DESIGN.md)  
+- [🎨 **System Architecture & Design Specification (DESIGN.md)**](DESIGN.md)  
   *System architecture diagram, sequence diagram, safety engine rules matrix, and UI/UX wireframes.*
 
-- [⏱️ **2-Hour Speedrun Roadmap & Task Division (ROADMAP.md)**](file:///C:/Projects/MedTrack/ROADMAP.md)  
+- [⏱️ **2-Hour Speedrun Roadmap & Task Division (ROADMAP.md)**](ROADMAP.md)  
   *Minute-by-minute timeline, team member allocation (Person 1, Person 2, Person 3), API contracts, and AI prompts.*
 
 ---
@@ -44,7 +44,7 @@ MediShield is designed for rapid 2-hour hackathon execution by a team of 3 devel
 
 ```bash
 # 1. Clone/Navigate to folder
-cd C:\Projects\MedTrack
+cd C:\\Projects\\MedTrack
 
 # 2. Install dependencies
 npm install
