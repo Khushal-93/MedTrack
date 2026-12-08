@@ -77,6 +77,9 @@ export function evaluateSafety(
   for (const allergy of patient.allergies || []) {
     const allergenLower = (allergy.allergen || '').toLowerCase().trim();
 
+    // Ignore incomplete allergy records; an empty allergen must not match every rule.
+    if (!allergenLower) continue;
+
     // Check against predefined allergy cross-reactivity rules
     for (const rule of ALLERGY_RULES) {
       const isMatchingAllergen =
